@@ -1,0 +1,5 @@
+.local_config.json
+workspace_tmp/
+__pycache__/
+*.pyc
+templates/*.docx

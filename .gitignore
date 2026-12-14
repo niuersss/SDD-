@@ -3,3 +3,4 @@ workspace_tmp/
 __pycache__/
 *.pyc
 templates/*.docx
+bin/

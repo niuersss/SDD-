@@ -1,7 +1,10 @@
-streamlit>=1.32.0
+streamlit>=1.12
 altair<5
 docxtpl>=0.16.7
 python-docx>=1.1.0
 openai>=1.30.0
 pypdf>=4.0.0
 openpyxl>=3.1.2
+Pillow>=9.0
+pywin32>=306
+pymupdf>=1.23
